@@ -1,0 +1,6 @@
+carpet
+field
+robot
+girl
+potato
+tomato
