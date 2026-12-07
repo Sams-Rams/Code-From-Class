@@ -35,23 +35,24 @@ def movie_data(filename):
 if __name__ == "__main__":
     file = "holiday_movie_sales.csv"
     holiday_movie_data = movie_data(file)
+    print(movie_data)
 
     #If I want to print the third row
-    print(holiday_movie_data[2])
+    #print(holiday_movie_data[2])
 
     #If I want to print the #1 movie of the holiday from the 3rd row
-    print(holiday_movie_data[2][5])
+    #print(holiday_movie_data[2][5])
 
     #If I want to print the #1 movie from the Halloween holiday
-    for row in holiday_movie_data:
-        if row[0] == "Halloween":
-            print(row[5])
+    #for row in holiday_movie_data:
+        #if row[0] == "Halloween":
+            #print(row[5])
 
     #If we we want to sum the total gross for Labor Day and Labor Day Weekend
-    movie_gross = 0
+    #movie_gross = 0
 
-    for row in holiday_movie_data:
-        if row[0] == "Labor Day" or row[0] == "Labor Day Weekend":
-            movie_gross += row[6]
+    #for row in holiday_movie_data:
+        #if row[0] == "Labor Day" or row[0] == "Labor Day Weekend":
+            #movie_gross += row[6]
 
-    print(movie_gross)
+    #print(movie_gross)
