@@ -1,0 +1,38 @@
+{
+  "Liam": [
+    "Emma",
+    "Raj"
+  ],
+  "Emma": [
+    "Chen",
+    "Liam",
+    "Sofia"
+  ],
+  "Chen": [
+    "Noah",
+    "Emma",
+    "Sofia"
+  ],
+  "Sofia": [
+    "Emma",
+    "Chen",
+    "Aiko"
+  ],
+  "Aiko": [
+    "Sofia",
+    "Noah",
+    "Priya"
+  ],
+  "Noah": [
+    "Aiko",
+    "Chen"
+  ],
+  "Priya": [
+    "Aiko",
+    "Raj"
+  ],
+  "Raj": [
+    "Liam",
+    "Priya"
+  ]
+}
